@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+
+<html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Your Viren Surprise 💗</title>
+
+<style> * { margin: 0; padding: 0; box-sizing: border-box; } body { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #ffd6e7, #fce4ec, #f8bbd0); font-family: Arial, sans-serif; overflow: hidden; padding: 20px; } .card { background: white; max-width: 480px; width: 100%; padding: 45px 25px; border-radius: 25px; text-align: center; box-shadow: 0 15px 45px rgba(130, 50, 90, 0.15); position: relative; z-index: 2; animation: appear 1s ease; } @keyframes appear { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } } .heart { font-size: 55px; margin-bottom: 15px; } h1 { color: #ad366a; font-size: 32px; margin-bottom: 20px; } h2 { color: #d94d83; font-size: 23px; margin: 20px 0; } p { color: #666; font-size: 16px; line-height: 1.8; } .highlight { color: #b22e68; font-weight: bold; } button { margin-top: 25px; padding: 14px 28px; border: none; border-radius: 30px; background: #c43d79; color: white; font-size: 15px; font-weight: bold; cursor: pointer; } button:hover { background: #922957; } .hidden { display: none; } #finalMessage { margin-top: 25px; animation: appear 0.8s ease; } .footer { margin-top: 30px; font-size: 12px; color: #aaa; } .floating { position: fixed; bottom: -30px; font-size: 25px; animation: floatUp 6s linear infinite; z-index: 1; } @keyframes floatUp { to { transform: translateY(-110vh) rotate(360deg); opacity: 0; } } </style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="heart">💗</div>
+
+<h1>WAIT A MINUTE!</h1>
+
+<p>Your exclusive Viren offer is...</p>
+
+<h2>99% OFF?! 😍</h2>
+
+<p>
+    Just kidding! 😂
+    <br><br>
+    There is no sale.
+    <br>
+    There is no discount.
+    <br>
+    And unfortunately, Viren Vadhera isn't included in the package.
+</p>
+
+<button onclick="revealPrank()">
+    WHAT?! TELL ME THE TRUTH 😂
+</button>
+
+<div id="finalMessage" class="hidden">
+
+    <h2>YOU'VE BEEN PRANKED! 🤣</h2>
+
+    <div class="heart">😭💗😂</div>
+
+    <p>
+        Surpriseeee!
+        <br><br>
+        This entire VirenVerse sale was created by
+        <span class="highlight">YOUR FRIEND!</span>
+        <br><br>
+        Someone knows EXACTLY how much you love
+        <span class="highlight">VIREN VADHERA</span>
+        from <i>Ek Hazaaron Mein Meri Behna Hai</i>.
+        <br><br>
+        Honestly, your standards are understandable.
+        A green flag like Viren deserves this level of appreciation! 😂
+        <br><br>
+        But seriously...
+        <br>
+        <span class="highlight">STOP FALLING FOR FAKE SALES AND START LOOKING FOR YOUR REAL-LIFE VIREN! ❤️</span>
+    </p>
+
+    <h2>Lots of love, your secret prankster! 💌</h2>
+
+</div>
+
+<div class="footer">
+    VirenVerse © 2026 | No Virens were harmed in this prank.
+</div>
+</div>
+
+<script> function revealPrank() { document.getElementById("finalMessage").classList.remove("hidden"); document.querySelector("button").style.display = "none"; } function createHeart() { const heart = document.createElement("div"); heart.className = "floating"; heart.innerHTML = ["💗", "💕", "❤️", "✨"][Math.floor(Math.random() * 4)]; heart.style.left = Math.random() * 100 + "vw"; heart.style.animationDuration = (4 + Math.random() * 4) + "s"; document.body.appendChild(heart); setTimeout(() => heart.remove(), 8000); } setInterval(createHeart, 700); </script>
+
+</body> </html>
+
+
